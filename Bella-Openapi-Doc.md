@@ -1,6 +1,6 @@
 ## AI能力点
 - **文本处理**
-  - [**聊天补全**](https://github.com/LianjiaTech/bella-openapi/wiki/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3%E2%80%90)：提供对话补全能力
+  - [**聊天补全**](https://github.com/LianjiaTech/bella-openapi/wiki/%E6%99%BA%E8%83%BD%E9%97%AE%E7%AD%94%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)：提供对话补全能力
   - [**文本向量**](https://github.com/LianjiaTech/bella-openapi/wiki/%E6%96%87%E6%9C%AC%E5%90%91%E9%87%8F%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)：生成文本的向量表示，用于语义搜索和相似度计算
 
 - **语音服务**
