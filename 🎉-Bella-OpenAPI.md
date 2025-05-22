@@ -1,5 +1,3 @@
-# 🎉 Bella OpenAPI
-
 ## 📢 加入我们的开源之旅
 
 - **项目文档**：访问 [https://doc.bella.top/](https://doc.bella.top/) 获取最新开源动态和技术文档
